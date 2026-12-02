@@ -3,4 +3,8 @@
 build/
 boards/
 .vscode/
+<<<<<<< Updated upstream
 .venv
+=======
+.venv/
+>>>>>>> Stashed changes
