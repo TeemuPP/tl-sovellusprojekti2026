@@ -164,7 +164,7 @@ for i in range(6):
 
     # Kaikki mittauspisteet
     ax.scatter(data[:, 0], data[:, 1], data[:, 2],
-               color=varit[i], alpha=1, s=10)
+               color=varit[i], alpha=0.3, s=10)
 
     # Keskipisteet
     ax.scatter(keskipisteet[i, 0],
