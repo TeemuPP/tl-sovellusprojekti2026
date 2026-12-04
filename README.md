@@ -8,7 +8,7 @@ Projekti seuraa seuraavanlaista arkkitehtuuria:
 
 <p align="center"><img src="https://github.com/TeemuPP/tl-sovellusprojekti2026/blob/main/arkkitehtuurikuva.png"</p>
 
-Projektin toteutus lähti liikke Nordic Semiconductorin valmiista koodista, mikä muokattiin lähettämään kiihtyvyysanturin mittausdataa Bluetoothin yli Raspberry Pi:lle, josta se edelleen ohjattiin Linux-serveriin MySQL-tietokantaan. Linux-palvelimeen tehtiin myös muokkauksia ja niistä löytyy esimerkit omasta kansiosta: mm. palomuuri, tcp-socket ja MySQL ja muun tarpeellisen asennus. Anturin mittaustietoja hyödennettiin koneoppiseen Kmeans algoritmin kautta:
+Projektin toteutus lähti liikkelle Nordic Semiconductorin valmiista koodista, mikä muokattiin lähettämään kiihtyvyysanturin mittausdataa Bluetoothin yli Raspberry Pi:lle, josta se edelleen ohjattiin Linux-serveriin MySQL-tietokantaan. Linux-palvelimeen tehtiin myös muokkauksia ja niistä löytyvät esimerkit omista kansiosta: mm. palomuuri, tcp-socket. Anturin mittaustietoja hyödennettiin koneoppiseen Kmeans algoritmin kautta:
 
 <table>
   <tr>
@@ -18,7 +18,7 @@ Projektin toteutus lähti liikke Nordic Semiconductorin valmiista koodista, mik�
     <td align="right"><img src="https://github.com/TeemuPP/tl-sovellusprojekti2026/blob/main/kmeans_after.png" width="500" height="500"></td>
   </tr>
 </table>
-Nähdään että arvotut keskipisteet ovat hieman missä sattuu annetulla alueella ja opetuksen jälkeen ne hakeutuvat datapisteiden clustereiden keskelle.
+Nähdään että arvotut keskipisteet ovat hieman missä sattuu annetulla alueella ja opetuksen jälkeen ne hakeutuvat datapisteiden clustereiden<sub>(vaaleat pisteet)</sub> keskelle. Ensimmäinen K-means algoritmi tehtiin pythonilla kuvitteellisella testidatalla ja siitä saadut keskipisteet siirrettiin mikrokontrollerin koodiin. K-means lisäksi tehtiin mikrokontrolleriin confusion-matrix sekä random forest luokittelija.
 
 ## Tekijät
  - Teemu Pitkäaho = [TeemuPP](https://github.com/TeemuPP/)
