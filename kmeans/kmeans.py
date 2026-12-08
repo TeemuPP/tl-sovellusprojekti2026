@@ -112,14 +112,14 @@ def jarjestaKeskipisteet(keskipisteet):
 
     jarjestetyt = np.zeros((6,3))
 
-    jarjestetyt[0] = keskipisteet[np.argmax(keskipisteet[:, 0])] # haetaan keskipisteistä rivi, missä suurin x
-    jarjestetyt[1] = keskipisteet[np.argmin(keskipisteet[:, 0])] # .. pienin x
+    jarjestetyt[0] = keskipisteet[np.argmin(keskipisteet[:, 0])] # haetaan keskipisteistä rivi, missä pienin x
+    jarjestetyt[1] = keskipisteet[np.argmax(keskipisteet[:, 0])] # .. suurin x
 
-    jarjestetyt[2] = keskipisteet[np.argmax(keskipisteet[:, 1])]
-    jarjestetyt[3] = keskipisteet[np.argmin(keskipisteet[:, 1])]
+    jarjestetyt[2] = keskipisteet[np.argmin(keskipisteet[:, 1])]
+    jarjestetyt[3] = keskipisteet[np.argmax(keskipisteet[:, 1])]
 
-    jarjestetyt[4] = keskipisteet[np.argmax(keskipisteet[:, 2])]
-    jarjestetyt[5] = keskipisteet[np.argmin(keskipisteet[:, 2])]
+    jarjestetyt[4] = keskipisteet[np.argmin(keskipisteet[:, 2])]
+    jarjestetyt[5] = keskipisteet[np.argmax(keskipisteet[:, 2])]
 
     return jarjestetyt
 
