@@ -18,10 +18,10 @@ Projektin toteutus lähti liikkelle Nordic Semiconductorin valmiista koodista, m
     <td align="right"><img src="https://github.com/TeemuPP/tl-sovellusprojekti2026/blob/main/kmeans_after.png" width="500" height="500"></td>
   </tr>
 </table>
-Nähdään että arvotut keskipisteet ovat hieman missä sattuu annetulla alueella ja opetuksen jälkeen ne hakeutuvat datapisteiden clustereiden<sub>(vaaleat pisteet)</sub> keskelle. Ensimmäinen K-means algoritmi tehtiin pythonilla kuvitteellisella testidatalla ja siitä saadut keskipisteet siirrettiin mikrokontrollerin koodiin. K-means lisäksi tehtiin mikrokontrolleriin confusion-matrix sekä random forest luokittelija. Seuraavaksi kuva Kmeans confusion matrixista:
+Nähdään että arvotut keskipisteet ovat hieman missä sattuu annetulla alueella ja opetuksen jälkeen ne hakeutuvat datapisteiden clustereiden<sub>(vaaleat pisteet)</sub> keskelle. Ensimmäinen K-means algoritmi tehtiin pythonilla kuvitteellisella testidatalla ja siitä saadut keskipisteet siirrettiin mikrokontrollerin koodiin. K-means lisäksi tehtiin mikrokontrolleriin confusion-matrix sekä random forest luokittelija. Seuraavaksi kuva Kmeans- ja Random Forest confusion matrixista:
 <p align="center"><img src="https://github.com/TeemuPP/tl-sovellusprojekti2026/blob/main/confusion_matrix.png"</p>
 
-Kuvaaja kertoo meille, että laite tunnistaa suunnan oikein.
+Kuvaajat kertoo meille, että laite tunnistaa suunnan oikein molemmilla algoritmeilla.
 
 ## Komponentit ja ohjelmistot
   [nRF5340](https://www.nordicsemi.com/Products/Development-hardware/nRF5340-DK)
